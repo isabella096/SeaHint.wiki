@@ -1,4 +1,4 @@
- Welcome to the SeaHint wiki!
+# #  Welcome to the SeaHint wiki!
 # Qual é a proposta?
  O aplicativo SeaHint tem como objetivo transformar a experiência dos turistas no litoral paulista, proporcionando um acesso fácil e personalizado às melhores praias da região. O app oferece uma curaria das praias, opções de acordo com o perfil e preferências do usuário, como praias para surfe, banho, pescaria, caminhadas, entre outras atividades. Além disso, a SeaHint visa promover destinos menos conhecidos, contribuindo para o desenvolvimento do turismo local e valorizando o patrimônio natural.
 # Pesquisa e justificativa da relevância do tema:
@@ -7,3 +7,6 @@
 No entanto, muitos desses visitantes limitam-se às praias populares, ignorando outras opções igualmente ou até mais acessíveis. O SeaHint busca mudar essa realidade, oferecendo um guia completo e acessível que destaca não apenas os destinos mais conhecidos, mas também praias menos frequentadas que têm potencial de atrair turistas em busca de novas experiências.
 
 Essa proposta vai ao encontro de uma tendência crescente de turismo sustentável, incentivando o fluxo de visitantes para áreas menos exploradas, o que beneficia as comunidades locais e alivia a pressão sobre as praias mais movimentadas. Dessa forma, o SeaHint contribui tanto para a satisfação dos turistas quanto para o desenvolvimento econômico das regiões litorâneas paulistas
+
+# link do video do projeto
+https://youtu.be/NfGncSjGM1Y?si=e0J88HJeF-YfFLNj
